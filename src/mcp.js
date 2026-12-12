@@ -36,7 +36,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string", description: "base, arbitrum, optimism, polygon, or ethereum" },
         toChain: { type: "string", description: "base, arbitrum, optimism, polygon, or ethereum" },
-        token: { type: "string", description: "USDC, USDT, or ETH" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10, description: "USDC, USDT, or ETH" },
         amount: { type: "string", description: "Human amount e.g. 100" },
         sample: { type: "boolean" },
       },
@@ -59,7 +59,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string" },
         toChain: { type: "string" },
-        token: { type: "string" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10 },
         amount: { type: "string" },
         sender: { type: "string", description: "0x EVM sender address" },
         aggregator: { type: "string", description: "Optional: relay, dln, or lifi" },
@@ -104,7 +104,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string" },
         toChain: { type: "string" },
-        token: { type: "string" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10 },
         amount: { type: "string" },
         apyDiffPct: { type: "string", description: "Incremental APY percentage points e.g. 4.5" },
         sample: { type: "boolean" },
@@ -129,7 +129,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string" },
         toChain: { type: "string" },
-        token: { type: "string" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10 },
         amount: { type: "string" },
       },
     },
@@ -152,7 +152,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string" },
         toChain: { type: "string" },
-        token: { type: "string" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10 },
         amount: { type: "string" },
         sender: { type: "string" },
         aggregator: { type: "string" },
@@ -197,7 +197,7 @@ const TOOL_LIST = [
       properties: {
         fromChain: { type: "string" },
         toChain: { type: "string" },
-        token: { type: "string" },
+        token: { type: "string", enum: ["USDC", "USDT", "ETH"], maxLength: 10 },
         amount: { type: "string" },
         apyDiffPct: { type: "string" },
       },
