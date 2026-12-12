@@ -208,6 +208,12 @@ export async function routeRequest(req, res, { fetchFn = fetch } = {}) {
     return sendJson(req, res, 200, buildMcpManifest(baseUrl));
   }
 
+  if (pathname === "/.well-known/agent-tools-verify.txt") {
+    return sendRaw(req, res, 200, "atc_RV519xnKNbeQWUCkFky807oihV-72Xl1", {
+      "Content-Type": "text/plain; charset=utf-8",
+    });
+  }
+
   if (pathname === "/openapi.json") {
     return sendJson(req, res, 200, buildOpenApiSpec(baseUrl));
   }
