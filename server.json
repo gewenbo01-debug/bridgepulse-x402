@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.gewenbo01-debug/bridgepulse-x402",
-  "description": "Zero-key cross-chain bridge quote & calldata aggregator (Relay, deBridge DLN, LI.FI) + stablecoin depeg radar via x402 MCP.",
+  "description": "Zero-key cross-chain bridge quote/calldata (Relay, DLN, LI.FI) & stablecoin depeg x402 MCP.",
   "repository": {
     "url": "https://github.com/gewenbo01-debug/bridgepulse-x402",
     "source": "github"
