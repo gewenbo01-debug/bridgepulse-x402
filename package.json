@@ -1,0 +1,27 @@
+{
+  "name": "bridgepulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key cross-chain bridge quote & calldata aggregator (Relay, deBridge DLN, LI.FI), DefiLlama stablecoin depeg radar, and gas-adjusted yield break-even oracle via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "bridgepulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "cross-chain-bridge",
+    "relay",
+    "lifi",
+    "debridge-dln",
+    "stablecoin-depeg",
+    "base-usdc",
+    "mcp",
+    "x402",
+    "defi",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}
