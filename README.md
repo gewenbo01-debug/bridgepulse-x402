@@ -1,5 +1,7 @@
 # BridgePulse x402 · 跨链桥实时比价与稳定币脱锚雷达
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-bridgepulse-x402-f565a555/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-bridgepulse-x402-f565a555)
+
 Zero-API-key cross-chain bridge quote & unsigned calldata aggregator (**Relay**, **deBridge DLN**, **LI.FI**), DefiLlama 477-asset stablecoin depeg stress radar, and gas-adjusted cross-chain yield break-even oracle over Base USDC x402 and Streamable HTTP / stdio MCP.
 
 ## Links
