@@ -1,18 +1,159 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/", "destination": "/api/index" },
-    { "source": "/guides/(.*)", "destination": "/api/index" },
-    { "source": "/report", "destination": "/api/index" },
-    { "source": "/badge.svg", "destination": "/api/index" },
-    { "source": "/api/(.*)", "destination": "/api/index" },
-    { "source": "/mcp", "destination": "/api/index" },
-    { "source": "/.well-known/(.*)", "destination": "/api/index" },
-    { "source": "/openapi.json", "destination": "/api/index" },
-    { "source": "/llms.txt", "destination": "/api/index" },
-    { "source": "/sitemap.xml", "destination": "/api/index" },
-    { "source": "/robots.txt", "destination": "/api/index" },
-    { "source": "/icon.svg", "destination": "/api/index" },
-    { "source": "/og.png", "destination": "/api/index" }
+    {
+      "source": "/.well-known/x402.json",
+      "destination": "/generated/x402-json.json"
+    },
+    {
+      "source": "/.well-known/x402",
+      "destination": "/generated/x402.json"
+    },
+    {
+      "source": "/.well-known/mcp.json",
+      "destination": "/generated/mcp-json.json"
+    },
+    {
+      "source": "/.well-known/agent-tools-verify.txt",
+      "destination": "/generated/agent-tools-verify-txt.txt"
+    },
+    {
+      "source": "/guides/base-to-arbitrum-usdc-bridge-fee-comparison",
+      "destination": "/generated/guides/base-to-arbitrum-usdc-bridge-fee-comparison.html"
+    },
+    {
+      "source": "/guides/autonomous-agent-cross-chain-calldata-x402",
+      "destination": "/generated/guides/autonomous-agent-cross-chain-calldata-x402.html"
+    },
+    {
+      "source": "/guides/stablecoin-depeg-stress-radar-defillama",
+      "destination": "/generated/guides/stablecoin-depeg-stress-radar-defillama.html"
+    },
+    {
+      "source": "/guides/cross-chain-yield-breakeven-calculator",
+      "destination": "/generated/guides/cross-chain-yield-breakeven-calculator.html"
+    },
+    {
+      "source": "/guides/self-host-multi-bridge-router-kit",
+      "destination": "/generated/guides/self-host-multi-bridge-router-kit.html"
+    },
+    {
+      "source": "/guides/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/report",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/badge.svg",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/index"
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "destination": "/api/index"
+    }
+  ],
+  "buildCommand": "node build-static.mjs",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/openapi.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/.well-known/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/generated/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/icon.svg",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/og.png",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/guides/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
   ]
 }
